@@ -31,7 +31,7 @@ Papers
 
 - **Fair Division of Work in Collaborative Mean Estimation via Axiomatic Bargaining**\
   Michael O. Harding\*, Alex Clinton\*, Kirthevasan Kandasamy\
-  Advances in Neural Information Processing Systems (NeurIPS) 2026 [[OpenReview]https://openreview.net/pdf?id=Fil0EoNr7j]
+  Advances in Neural Information Processing Systems (NeurIPS) 2026 [[OpenReview](https://openreview.net/pdf?id=Fil0EoNr7j)]
 
 - **Learning from Biased and Costly Data Sources: Minimax-optimal Data Collection under a Budget**\
   Michael O. Harding, Vikas Singh,  Kirthevasan Kandasamy\
